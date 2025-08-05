@@ -2,4 +2,4 @@
 This is a demo of Git &amp; Github class.
 
 # teacher
-Shradhs khapra
+Shradha khapra
